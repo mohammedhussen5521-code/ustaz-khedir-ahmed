@@ -1,1 +1,196 @@
 
+<!DOCTYPE html>
+<html lang="am" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>የዑስታዝ ኸድር አህመድ አል-ከሚሴ ትምህርቶች</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f6f0;color:#20352b;line-height:1.8}
+header{background:#103f30;color:white;padding:18px 6%}
+nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-weight:bold;font-size:17px}
+select{padding:10px;border-radius:8px;border:1px solid #ddd;font-size:15px}
+.hero{background:linear-gradient(135deg,#104b38,#287858);color:white;text-align:center;padding:75px 18px}
+.hero h1{font-size:clamp(27px,5vw,43px);margin:0 0 15px}
+.hero p{max-width:700px;margin:auto;color:#e7f0eb;font-size:17px}
+.btn{display:inline-block;background:#d7aa52;color:#18382b;padding:11px 24px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:23px}
+main{max-width:1100px;margin:auto;padding:40px 18px}
+h2{color:#145c45}
+.intro{text-align:center;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:white;border:1px solid #e1e7e2;border-radius:13px;padding:22px;box-shadow:0 4px 15px #00000008}
+.card-icon{font-size:38px}
+.card h3{color:#145c45;margin-bottom:5px}
+.card p{color:#65736b;font-size:14px}
+.card a{display:inline-block;background:#145c45;color:white;padding:8px 17px;border-radius:7px;text-decoration:none;font-weight:bold}
+.contact{background:#eaf2ed;padding:25px;border-radius:12px;margin-top:40px;text-align:center}
+footer{background:#103f30;color:white;text-align:center;padding:25px;margin-top:40px}
+@media(max-width:550px){nav{flex-direction:column}.hero{padding:50px 15px}}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">📖 KHADIR AHMED AL-KAMISE</div>
+<select id="language" onchange="changeLanguage()">
+<option value="am">አማርኛ</option>
+<option value="ar">العربية</option>
+<option value="en">English</option>
+</select>
+</nav>
+</header>
+
+<section class="hero">
+<h1 id="welcome">የሸሪዓ እውቀት ለሁሉም</h1>
+<p id="intro">የዑስታዝ ኸድር አህመድ አል-ከሚሴ ትምህርቶች። በአቂዳ፣ በተውሂድ፣ በፊቅህ፣ በሐዲስና በተፍሲር የሸሪዓ ትምህርቶችን ያግኙ።</p>
+<a href="#lessons" class="btn" id="explore">ትምህርቶችን ይመልከቱ</a>
+</section>
+
+<main>
+<section class="intro">
+<h2 id="sectionTitle">የትምህርት ምድቦች</h2>
+<p id="sectionDesc">የሚፈልጉትን የሸሪዓ ትምህርት ይምረጡ።</p>
+</section>
+
+<div class="grid" id="lessons">
+
+<div class="card">
+<div class="card-icon">🕌</div>
+<h3 id="c1">የአቂዳ ትምህርቶች</h3>
+<p id="d1">የእስልምና እምነት ትምህርቶች።</p>
+<a href="#contact" id="b1">ዝርዝር</a>
+</div>
+
+<div class="card">
+<div class="card-icon">📖</div>
+<h3 id="c2">የተውሂድ ትምህርቶች</h3>
+<p id="d2">ስለ አላህ አንድነት ትምህርቶች።</p>
+<a href="#contact" id="b2">ዝርዝር</a>
+</div>
+
+<div class="card">
+<div class="card-icon">📚</div>
+<h3 id="c3">የፊቅህ ትምህርቶች</h3>
+<p id="d3">የኢስላማዊ ሕግጋት ትምህርቶች።</p>
+<a href="#contact" id="b3">ዝርዝር</a>
+</div>
+
+<div class="card">
+<div class="card-icon">📜</div>
+<h3 id="c4">የሐዲስ ትምህርቶች</h3>
+<p id="d4">የነቢዩ ﷺ ሐዲሶች ትምህርት።</p>
+<a href="#contact" id="b4">ዝርዝር</a>
+</div>
+
+<div class="card">
+<div class="card-icon">📕</div>
+<h3 id="c5">የተፍሲር ትምህርቶች</h3>
+<p id="d5">የቁርዓን ትርጓሜ ትምህርቶች።</p>
+<a href="#contact" id="b5">ዝርዝር</a>
+</div>
+
+<div class="card">
+<div class="card-icon">🎧</div>
+<h3 id="c6">የድምፅ ደርሶች</h3>
+<p id="d6">የዑስታዙን የድምፅ ትምህርቶች ያግኙ።</p>
+<a href="#contact" id="b6">ዝርዝር</a>
+</div>
+
+<div class="card">
+<div class="card-icon">📄</div>
+<h3 id="c7">የPDF መጽሐፍት</h3>
+<p id="d7">የሸሪዓ ኪታቦችና የትምህርት ማስታወሻዎች።</p>
+<a href="#contact" id="b7">ዝርዝር</a>
+</div>
+
+</div>
+
+<section class="contact" id="contact">
+<h2 id="contactTitle">መገናኛ</h2>
+<p id="contactText">ለትምህርቶችና ለተጨማሪ መረጃ ያግኙን።</p>
+</section>
+
+</main>
+
+<footer>
+<p id="footer">የዑስታዝ ኸድር አህመድ አል-ከሚሴ ትምህርቶች</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+const data={
+am:{
+welcome:"የሸሪዓ እውቀት ለሁሉም",
+intro:"የዑስታዝ ኸድር አህመድ አል-ከሚሴ ትምህርቶች። በአቂዳ፣ በተውሂድ፣ በፊቅህ፣ በሐዲስና በተፍሲር የሸሪዓ ትምህርቶችን ያግኙ።",
+explore:"ትምህርቶችን ይመልከቱ",
+sectionTitle:"የትምህርት ምድቦች",
+sectionDesc:"የሚፈልጉትን የሸሪዓ ትምህርት ይምረጡ።",
+c1:"የአቂዳ ትምህርቶች",d1:"የእስልምና እምነት ትምህርቶች።",
+c2:"የተውሂድ ትምህርቶች",d2:"ስለ አላህ አንድነት ትምህርቶች።",
+c3:"የፊቅህ ትምህርቶች",d3:"የኢስላማዊ ሕግጋት ትምህርቶች።",
+c4:"የሐዲስ ትምህርቶች",d4:"የነቢዩ ﷺ ሐዲሶች ትምህርት።",
+c5:"የተፍሲር ትምህርቶች",d5:"የቁርዓን ትርጓሜ ትምህርቶች።",
+c6:"የድምፅ ደርሶች",d6:"የዑስታዙን የድምፅ ትምህርቶች ያግኙ።",
+c7:"የPDF መጽሐፍት",d7:"የሸሪዓ ኪታቦችና የትምህርት ማስታወሻዎች።",
+contactTitle:"መገናኛ",contactText:"ለትምህርቶችና ለተጨማሪ መረጃ ያግኙን።",
+footer:"የዑስታዝ ኸድር አህመድ አል-ከሚሴ ትምህርቶች",
+button:"ዝርዝር"
+},
+ar:{
+welcome:"العلم الشرعي للجميع",
+intro:"دروس الأستاذ خضر أحمد الكَميسي في العقيدة والتوحيد والفقه والحديث والتفسير.",
+explore:"تصفح الدروس",
+sectionTitle:"أقسام الدروس",
+sectionDesc:"اختر الدرس الشرعي الذي تريد متابعته.",
+c1:"دروس العقيدة",d1:"دروس العقيدة الإسلامية.",
+c2:"دروس التوحيد",d2:"دروس توحيد الله.",
+c3:"دروس الفقه",d3:"دروس الأحكام الشرعية.",
+c4:"دروس الحديث",d4:"دروس أحاديث النبي ﷺ.",
+c5:"دروس التفسير",d5:"دروس تفسير القرآن الكريم.",
+c6:"الدروس الصوتية",d6:"استمع إلى الدروس الصوتية للأستاذ.",
+c7:"كتب PDF",d7:"الكتب الشرعية والمذكرات التعليمية.",
+contactTitle:"التواصل",contactText:"للدروس والمعلومات الإضافية تواصلوا معنا.",
+footer:"دروس الأستاذ خضر أحمد الكَميسي",
+button:"التفاصيل"
+},
+en:{
+welcome:"Islamic Knowledge for Everyone",
+intro:"Lessons by Ustaz Khadir Ahmed Al-Kamise in Aqeedah, Tawheed, Fiqh, Hadith and Tafsir.",
+explore:"Explore Lessons",
+sectionTitle:"Lesson Categories",
+sectionDesc:"Choose the Islamic lesson you want to study.",
+c1:"Aqeedah Lessons",d1:"Lessons on Islamic belief.",
+c2:"Tawheed Lessons",d2:"Lessons on the Oneness of Allah.",
+c3:"Fiqh Lessons",d3:"Islamic jurisprudence lessons.",
+c4:"Hadith Lessons",d4:"Lessons from the Hadith of Prophet Muhammad ﷺ.",
+c5:"Tafsir Lessons",d5:"Explanations of the Noble Quran.",
+c6:"Audio Lessons",d6:"Listen to the teacher's audio lessons.",
+c7:"PDF Books",d7:"Islamic books and study notes.",
+contactTitle:"Contact",contactText:"Contact us for lessons and further information.",
+footer:"Lessons by Ustaz Khadir Ahmed Al-Kamise",
+button:"Details"
+}
+};
+
+function changeLanguage(){
+const lang=document.getElementById("language").value;
+const t=data[lang];
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+Object.keys(t).forEach(key=>{
+const el=document.getElementById(key);
+if(el)el.textContent=t[key];
+});
+for(let i=1;i<=7;i++){
+document.getElementById("b"+i).textContent=t.button;
+}
+}
+</script>
+</body>
+</html>
+
